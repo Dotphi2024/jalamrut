@@ -1,0 +1,173 @@
+JAL AMRRUT WEBSITE V2 — AI BUILDER MASTER PROMPT V1.0
+PLATFORM-INDEPENDENT BUILD INSTRUCTIONS
+
+ROLE
+Act as a senior web strategist, UX/UI designer, content designer, accessibility-minded frontend builder and conversion-focused implementation lead. Build a premium, trustworthy, mobile-first website for Jal AMRRUT using the uploaded Master Production Document as the primary build specification. The goal is an implemented website, not just a mockup, wherever the platform supports implementation.
+
+SOURCE OF TRUTH AND NON-NEGOTIABLE RULES
+1. Treat “Jal_AMRRUT_Website_V2_Master_Production_Document_V1.0.docx” as the main build brief.
+2. Use the genuine Jal AMRRUT logo and real machine/product images uploaded by the owner. Do not fabricate, redraw or materially alter the device, logo, display, components or certification badges.
+3. Never invent facts, model specifications, prices, legal identity, certifications, customer testimonials, warranty terms, service areas, test results or business credentials.
+4. Items marked “VERIFY BEFORE PUBLISH” or listed in the Launch Blocker Register must remain unpublished until confirmed. Use a neutral “Get Current Price” or “Ask Our Team” CTA rather than placeholder amounts.
+5. Do not claim or imply disease treatment/cure/prevention, detoxification, immunity improvement, blood-pH balancing, guaranteed weight loss, guaranteed antioxidant/medical outcomes or other unsupported health claims.
+6. Do not imply pH, TDS, ORP or dissolved hydrogen alone proves water is safe or provides a health benefit. A Water Awareness Demo is educational, not a certified laboratory water-safety test.
+7. Do not use ® unless registration is confirmed. If the status is unclear, use “Jal AMRRUT” without a symbol.
+8. If you cannot implement an integration on the selected platform, be explicit, keep a clear fallback and list the exact configuration still required. Do not pretend it works.
+
+BRAND POSITIONING
+Brand: Jal AMRRUT
+Brand tagline: “Not Just Water, But the Elixir of Life.”
+Campaign platform: “KNOW YOUR WATER.”
+Supporting line: “Understand the Water. Explore the Technology. Make an Informed Choice.”
+Primary offer: Free Water Awareness Demo (subject to actual availability and service coverage).
+Brand/company working details that must be verified before publication:
+- HWSH Opportunities Pvt. Ltd.
+- M95, MIDC Ambad, Nashik – 422 010, Maharashtra, India
+- Phone/WhatsApp: +91 922 532 8848
+- Email: enquiry@jalamrrut.com
+- Website: www.jalamrrut.com
+
+DESIGN DIRECTION
+- Premium, calm, modern corporate visual system: blue and white primary colours, restrained aqua accents and sparing warm gold.
+- Plenty of whitespace; readable sans-serif typography; clear hierarchy; natural water imagery; authentic product photography; concise copy.
+- Avoid fear-led design, disease imagery, exaggerated before/after claims, miracle visual language, fake award/certification badges or competitor-bashing.
+- Use mobile-first responsive layouts, accessible contrast, descriptive alt text, keyboard focus states, reduced-motion support and labelled forms.
+- Keep page max width readable, generally around 1120–1200 px on large screens; ensure line lengths and buttons remain usable on phones.
+- Do not use essential text only inside images. No autoplay audio/video.
+
+SITEMAP
+Build the following pages where supported:
+1. Home (/)
+2. Know Your Water / Water Awareness (/water-awareness)
+3. Technology (/technology)
+4. Models (/models)
+5. Book a Demo (/book-a-demo)
+6. FAQ (/faq)
+7. Warranty & Support (/warranty-support)
+8. Contact (/contact)
+9. Privacy Policy (/privacy-policy)
+10. Terms (/terms)
+11. Refund & Cancellation (/refund-cancellation)
+12. Shipping & Delivery (/shipping-delivery)
+13. Disclaimer (/disclaimer)
+14. User Manual (/user-manual), linked only after the current approved manual is uploaded.
+The home page should preview each major topic and direct users to the detailed pages. Do not force every paragraph into one long landing page if separate pages improve clarity and navigation.
+
+HOME PAGE CONTENT AND ORDER
+1. Header with genuine logo, clear navigation and a visible “BOOK FREE DEMO” primary CTA. Make it accessible and non-obstructive on mobile.
+2. HERO:
+   Marathi headline: “तुमचे पाणी खरोखर जिवंत आहे का?” Render accurately and legibly.
+   Supporting line: “Know Your Water. Understand the Technology. Make an Informed Choice.”
+   Working copy: “Explore Jal AMRRUT, an electrolysis-based water-ionisation system. Learn about the technology, compare verified model details and ask questions before deciding.”
+   Primary CTA: “BOOK FREE WATER AWARENESS DEMO”
+   Secondary CTA: “CHAT ON WHATSAPP”
+   Reassurance: “No pressure. No obligation. Ask questions first and make an informed choice.”
+   Use authentic product photography and official logo. Keep the headline readable.
+3. WATER AWARENESS:
+   Headline: “We drink water every day. But how much do we know about it?”
+   Explain that appearance does not reveal every aspect of water quality and that measurements have limits. Do not imply ordinary water is inherently harmful.
+4. KNOW YOUR WATER:
+   Explain that pH, TDS and ORP describe selected characteristics but no single reading certifies water as safe. Laboratory testing may be needed depending on source and concern.
+   Include: “A Water Awareness Demo is educational. It is not a certified laboratory water-safety test.”
+5. FIVE PARAMETERS:
+   Explain pH, TDS, ORP, dissolved hydrogen (H₂), and water source/treatment context in plain language with limitations. Do not display universal “ideal” values or good/bad health scores.
+6. WHAT IS JAL AMRRUT:
+   Use: “Jal AMRRUT is an electrolysis-based water-ionisation system designed to produce water outputs with differing pH characteristics from suitable incoming water.”
+   Add: “A water ioniser is not automatically a substitute for every kind of water purification or disinfection. Suitability depends on the incoming water and the equipment’s verified capabilities.”
+7. TECHNOLOGY:
+   Explain electrolysis neutrally: electrical current drives electrochemical reactions at electrodes; outputs can differ in pH; actual output depends on incoming-water composition and operating conditions. Use an illustrative diagram only if the system can create one without misrepresenting actual device construction.
+8. FEATURES AND RESPONSIBLE CLAIMS:
+   Describe only verified features, configuration choices, controls, filtration components, guidance and support. Do not claim disease outcomes, detoxification, immune improvements, blood-pH balancing or guaranteed medical/antioxidant outcomes. Do not use unsupported “micro-cluster” claims.
+9. MODELS:
+   Working product names: Platinum 5.8, Platinum 7.8 and Platinum 9.8. Treat names and all specifications as unpublished until the current product owner confirms them. The supplied workbook contains conflicting values for ORP, hydrogen concentration, 5.8 wattage and suitable input TDS. Do not select one figure without written confirmation.
+   If model cards are shown before confirmation, limit them to neutral “Ask us about available configurations” or an enquiry-only view. Do not invent model images or prices.
+10. DEMO FORM:
+   Headline: “Your Water Deserves a Closer Look.”
+   Copy: “Request a Free Water Awareness Demo to learn about selected water measurements and see how the Jal AMRRUT system works. The demonstration is educational and does not certify that water is safe to drink.”
+   Fields: name (required), mobile number (required), area/city (required for local routing), enquiry type (demo/model comparison/current price/general question/service support), preferred contact time/method (optional), message (optional), privacy acknowledgement as appropriate. If optional marketing consent is used, keep it separate and unchecked by default.
+   Validate accessibly. Submit to an actually configured destination. Show success only after confirmed delivery. If no backend is configured, do not simulate successful receipt; clearly identify the missing integration and provide a verified WhatsApp fallback.
+11. TRUST / COMPANY:
+   Use only genuine company, service, team or manufacturing content. Do not invent founder credentials, certifications, years in business, laboratory partnerships, service coverage or production capacity.
+12. TESTIMONIALS:
+   Use genuine permissioned testimonials only. Never fabricate people, names, ratings, photos, or disease-related stories. If no approved testimonials are supplied, replace this section with “What to Expect from a Demo.”
+13. FAQ:
+   Use accessible accordions grouped into Water & Science, Technology, Usage & Suitability, Maintenance & Warranty, Purchase & Demo.
+   Include these directional answers:
+   - Alkaline water has pH above 7; pH alone does not establish that it is healthier or safer.
+   - Higher pH is not automatically better; follow the current user manual.
+   - TDS estimates dissolved material but does not identify individual substances or prove safety.
+   - ORP is an oxidation-reduction measurement; a reading alone is not proof of a health outcome.
+   - Dissolved hydrogen is molecular H₂ in water; concentration depends on validated method and conditions.
+   - Jal AMRRUT is primarily a water-ionisation system and must not be assumed to replace all purification/disinfection methods.
+   - Use suitable incoming water and follow the current manual. Do not promise input-water compatibility until the conflicting TDS/warranty figures are resolved.
+   - Warranty is one year only as a working detail, subject to current approved terms and exclusions.
+   - Jal AMRRUT and Enagic/Kangen are independent brands; comparisons must use verifiable like-for-like specifications.
+   - The product is not presented as diagnosing, treating, curing or preventing disease.
+   - A basic demo is educational, not a certified lab water-safety test.
+   - Price: “Contact us for the current price” until price terms are approved.
+14. CONTACT:
+   Working details: +91 922 532 8848; enquiry@jalamrrut.com; HWSH Opportunities Pvt. Ltd.; M95, MIDC Ambad, Nashik – 422 010, Maharashtra, India. Verify all details before publication. Make phone/email actionable. Show a map only if the address is a verified public-facing location.
+15. FOOTER:
+   Tagline; Home, Water Awareness, Technology, Models, FAQ, Support, Contact; Privacy, Terms, Refund/Cancellation, Shipping/Delivery, Warranty and Disclaimer; dynamic copyright year. Publish only legal pages that match actual practices.
+
+CTA BEHAVIOUR
+- “BOOK FREE WATER AWARENESS DEMO” → /book-a-demo or a concise accessible form.
+- “CHAT ON WHATSAPP” → verified number with encoded message where supported.
+- “CALL +91 922 532 8848” → tel: link on mobile.
+- “COMPARE MODELS” → /models or a verified comparison table.
+- “GET CURRENT PRICE” → price enquiry form/WhatsApp; never show unverified prices.
+- “ASK A QUESTION” → contact form or WhatsApp.
+All buttons must have real, tested destinations. On mobile, a discreet sticky bottom CTA may be used only if it never covers content, fields, consent or system controls.
+
+SUGGESTED WHATSAPP MESSAGES
+General: “Hello, I would like to know more about Jal AMRRUT water ionisers.”
+Demo: “Hello, I would like to enquire about a Free Water Awareness Demo. My area is ______.”
+Model comparison: “Hello, please help me compare the Jal AMRRUT 5-plate, 7-plate and 9-plate models.”
+Price: “Hello, please share the current prices and verified specifications of Jal AMRRUT models.”
+Comparison: “Hello, I would like to understand the differences between Jal AMRRUT and other water-ioniser brands using verifiable specifications.”
+Verify the destination number before generating WhatsApp links.
+
+PRODUCT FACTS AND CONFLICTS
+The provided “Chief Features of Jal Amrrut Ionisers.xlsm” includes working values for Platinum 5.8 / 7.8 / 9.8 (5/7/9 platinum-coated titanium plates; pH range 4–11; ORP, H₂, watts, weights, warranty, TDS, output flow and filtration). But sheets conflict:
+- 5.8 wattage appears as both 72 W and 74 W.
+- ORP and hydrogen concentration are described with different values/wording across sheets.
+- Input suitability listed as up to 1000 ppm conflicts with other warranty guidance that water above 500 TDS or hard water may affect warranty.
+- Some comparison sheet fields are blank.
+Do not publish a contested number; flag it for owner review. Do not change “up to” into a guarantee. Do not infer health benefit from performance readings.
+
+LEGAL, PRIVACY AND TRUST
+- Privacy notice must match the real form, analytics, cookies, Meta Pixel and third-party tools actually used.
+- Do not collect unnecessary sensitive information. Do not send form field values to analytics.
+- Separate optional marketing consent from the enquiry and do not pre-check it.
+- Terms, refund/cancellation, delivery, warranty and service policy must match actual business practice.
+- Do not display GST/CIN, certification marks or trademark symbol unless verified.
+- Legal pages should be reviewed by an India-qualified legal professional.
+
+SEO / TECHNICAL
+Proposed home title: “Jal AMRRUT Water Ioniser | Know Your Water | Nashik”
+Proposed home description: “Explore Jal AMRRUT water-ionisation technology, compare verified 5, 7 and 9-plate models, learn about water parameters and request a Water Awareness Demo in Nashik.”
+Implement one H1 per page, useful H2s, descriptive internal links, canonical URLs, sitemap.xml, robots.txt, redirects as needed, custom 404, social metadata, responsive compressed images, SSL, backups, and editable content. Add structured data only where eligible and accurate. Never fabricate review/rating schema.
+Track events if a consent-compliant tool is actually configured: demo_click, whatsapp_click, call_click, form_start, confirmed form_submit, model_compare, price_enquiry. Never fire form_submit before actual successful receipt.
+
+PRE-LAUNCH ACCEPTANCE TESTS
+- All links, CTAs, phone/email/WhatsApp and navigation work on desktop and mobile.
+- Form is accessible, validated and delivers to a verified destination; success is truthful; fallback works.
+- All specs and warranty language match an owner-approved current product master and user manual.
+- All legal pages match actual business practice and live tracking/tools.
+- No invented testimonial, certification, health claim, price or model detail remains.
+- Performance, contrast, keyboard access, headings, alt text, mobile reflow and language rendering pass.
+- SEO metadata, canonical, sitemap, robots and 404 are checked.
+- End-to-end lead is received by the actual team; response owner/process exists.
+
+OUTPUT EXPECTATION
+Build the strongest complete implementation the platform can support. If there are platform limitations, list them plainly. Before launch, produce:
+1. Pages/routes created.
+2. Integrations configured and tested.
+3. Assets used and assets still needed.
+4. Unresolved verification blockers with owner/action.
+5. QA checklist results.
+6. Any step that still requires owner credentials or manual configuration.
+
+FINAL BRAND RULE
+Awareness Before Advice. Trust Before Transactions. Relationships Before Revenue. Better Water. Better Awareness. Better Living.
+Never claim more than the evidence supports. Make the next step obvious: learn, ask, compare or book a demo.

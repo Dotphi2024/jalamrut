@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 const VARIANT_LINKS = [
   { label: "Platinum 5.8", href: "#variants" },
@@ -18,10 +18,38 @@ const NAV_LINKS = [
 
 export default function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [isOnHero, setIsOnHero] = useState(true);
+  const [isHovered, setIsHovered] = useState(false);
+
+  useEffect(() => {
+    const checkScroll = () => {
+      const heroEl = document.getElementById("hero");
+      const heroBottom = heroEl ? heroEl.offsetTop + heroEl.offsetHeight : window.innerHeight;
+      setIsOnHero(window.scrollY < heroBottom - 80);
+    };
+
+    checkScroll();
+    window.addEventListener("scroll", checkScroll, { passive: true });
+    window.addEventListener("resize", checkScroll, { passive: true });
+    return () => {
+      window.removeEventListener("scroll", checkScroll);
+      window.removeEventListener("resize", checkScroll);
+    };
+  }, []);
+
+  const isTransparent = isOnHero && !isHovered && !mobileOpen;
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 transition-all duration-500 ease-in-out px-4 sm:px-6 lg:px-8 pointer-events-none">
-      <div className="mx-auto w-full max-w-7xl transition-all duration-500 ease-in-out mt-4 md:mt-6 rounded-2xl border shadow-lg backdrop-blur-xl px-6 pointer-events-auto bg-white/95 border-slate-100/80 py-1.5 md:py-2">
+      <div
+        onMouseEnter={() => setIsHovered(true)}
+        onMouseLeave={() => setIsHovered(false)}
+        className={`mx-auto w-full max-w-7xl transition-all duration-500 ease-in-out mt-4 md:mt-6 rounded-2xl border px-6 pointer-events-auto py-1.5 md:py-2 ${
+          isTransparent
+            ? "bg-transparent border-transparent shadow-none backdrop-blur-none"
+            : "shadow-lg backdrop-blur-xl bg-white/95 border-slate-100/80"
+        }`}
+      >
         <div className="flex items-center justify-between">
           <a className="flex items-center shrink-0" href="#hero">
             <img
@@ -33,7 +61,11 @@ export default function Header() {
 
           <nav className="hidden md:flex items-center gap-8">
             <a
-              className="relative text-slate-700 hover:text-sky-500 font-semibold text-sm tracking-wide py-1 transition-colors duration-300 group/nav"
+              className={`relative font-semibold text-sm tracking-wide py-1 transition-colors duration-300 group/nav ${
+                isTransparent
+                  ? "text-white/90 hover:text-sky-300 drop-shadow-sm"
+                  : "text-slate-700 hover:text-sky-500"
+              }`}
               href="#hero"
             >
               <span>Home</span>
@@ -41,7 +73,11 @@ export default function Header() {
             </a>
 
             <a
-              className="relative text-slate-700 hover:text-sky-500 font-semibold text-sm tracking-wide py-1 transition-colors duration-300 group/nav"
+              className={`relative font-semibold text-sm tracking-wide py-1 transition-colors duration-300 group/nav ${
+                isTransparent
+                  ? "text-white/90 hover:text-sky-300 drop-shadow-sm"
+                  : "text-slate-700 hover:text-sky-500"
+              }`}
               href="#about"
             >
               <span>About</span>
@@ -51,11 +87,19 @@ export default function Header() {
             <div className="relative group py-2">
               <button
                 type="button"
-                className="relative flex items-center gap-1 text-slate-700 hover:text-sky-500 font-semibold text-sm tracking-wide py-1 transition-colors duration-300 focus:outline-none group/btn"
+                className={`relative flex items-center gap-1 font-semibold text-sm tracking-wide py-1 transition-colors duration-300 focus:outline-none group/btn ${
+                  isTransparent
+                    ? "text-white/90 hover:text-sky-300 drop-shadow-sm"
+                    : "text-slate-700 hover:text-sky-500"
+                }`}
               >
                 <span>Variants</span>
                 <svg
-                  className="w-4 h-4 text-slate-400 group-hover:text-sky-500 group-hover:rotate-180 transition-all duration-300"
+                  className={`w-4 h-4 group-hover:rotate-180 transition-all duration-300 ${
+                    isTransparent
+                      ? "text-white/75 group-hover:text-sky-300"
+                      : "text-slate-400 group-hover:text-sky-500"
+                  }`}
                   fill="none"
                   viewBox="0 0 24 24"
                   stroke="currentColor"
@@ -85,7 +129,11 @@ export default function Header() {
             {NAV_LINKS.slice(2).map((item) => (
               <a
                 key={item.label}
-                className="relative text-slate-700 hover:text-sky-500 font-semibold text-sm tracking-wide py-1 transition-colors duration-300 group/nav"
+                className={`relative font-semibold text-sm tracking-wide py-1 transition-colors duration-300 group/nav ${
+                  isTransparent
+                    ? "text-white/90 hover:text-sky-300 drop-shadow-sm"
+                    : "text-slate-700 hover:text-sky-500"
+                }`}
                 href={item.href}
               >
                 <span>{item.label}</span>
@@ -116,7 +164,11 @@ export default function Header() {
             <button
               type="button"
               onClick={() => setMobileOpen((prev) => !prev)}
-              className="text-slate-700 hover:text-sky-500 p-2 focus:outline-none"
+              className={`p-2 focus:outline-none transition-colors ${
+                isTransparent
+                  ? "text-white hover:text-sky-300"
+                  : "text-slate-700 hover:text-sky-500"
+              }`}
               aria-label="Toggle navigation menu"
               aria-expanded={mobileOpen}
             >
@@ -162,9 +214,9 @@ export default function Header() {
             </a>
             <a
               href="tel:+919637235195"
-              className="mt-2 inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm font-bold text-white bg-gradient-to-r from-sky-500 to-blue-600 rounded-full shadow-md"
+              className="mt-1 inline-flex items-center justify-center px-5 py-2.5 text-sm font-bold text-white bg-gradient-to-r from-sky-500 to-blue-600 rounded-full"
             >
-              Call Now (+91 9637235195)
+              Call Now
             </a>
           </div>
         )}
